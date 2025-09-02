@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manish Yadav - Portfolio</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/enhanced-styles.css">
+    <link rel="stylesheet" href="assets/css/transitions.css">
+    <link rel="stylesheet" href="assets/css/sections.css">
+    <link rel="stylesheet" href="assets/css/profile-cards.css">
+    <link rel="stylesheet" href="assets/css/modern-ui.css">
+    <link rel="stylesheet" href="assets/css/ui-enhancements.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Preload -->
+    <div class="page-loader"></div>
+    <link rel="preload" href="assets/resume.pdf" as="document">
+    <!-- Default to light mode -->
+    <script>document.body.classList.remove('dark-mode');</script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-mode">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-logo">MY</div>
+        <div class="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="animate-text">Hi, I'm Manish Yadav</h1>
+            <p class="animate-text">Full Stack Developer | MERN Specialist</p>
+            <p class="hero-description">Crafting innovative web solutions with modern technologies</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="cta-button">Get In Touch</a>
+                <a href="#projects" class="cta-button secondary">View Projects</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">600+</span>
+                    <span class="stat-label">DSA Problems Solved</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="assets/images/image1234.jpg" alt="Manish Yadav">
+            </div>
+            <div class="about-text">
+                <p class="about-greeting">Hello! I'm Manish Yadav</p>
+                <p>A passionate Full Stack Developer specializing in the MERN stack, with a strong foundation in data structures and algorithms. I'm currently pursuing my B.Tech in Computer Science and Engineering at Madan Mohan Malaviya University of Technology.</p>
+                <p>I love turning complex problems into simple, beautiful, and intuitive solutions. My expertise lies in creating modern web applications using React.js, Node.js, and related technologies. I'm particularly interested in building scalable applications and optimizing performance.</p>
+                <p>Beyond coding, I'm an active problem solver with 600+ DSA problems solved across various platforms. I believe in continuous learning and staying updated with the latest technologies.</p>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>B.Tech in CSE</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-code"></i>
+                        <span>Full Stack Developer</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Competitive Programmer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <!-- Project Card 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/images/image1.png" alt="Project 1">
+                </div>
+                <div class="project-info">
+                    <h3> Study Notion–Online Learning Platform</h3>
+                    <p>Engineered a full-stack e-learning platform enabling instructors to create/manage courses and learners to enroll in and
+ purchase them.
+ Implemented secure JWT-based authentication, payment gateway integration, and cloud storage (Cloudinary) for
+ media handling.
+ Enhanced user experience using Redux Toolkit for state management and responsive UI with Tailwind CSS.</p>
+                    <div class="project-tech">
+                        <span>React.Js</span>
+                        <span>Tailwind CSS</span>
+                        <span>Express.Js</span>
+                        <span>Node.Js</span>
+                        <span>MongoDB</span> 
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/manishyadav-10/Study_Notion" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://study-notion1-rouge.vercel.app/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+             <!-- Project Card 2 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/images/image2.png" alt="Project 2">
+                </div>
+                <div class="project-info">
+                    <h3>Real-Time Chat Application</h3>
+                    <p>Developed a real-time chat application with private/public messaging using WebSockets (Socket.IO) and MongoDB.
+ Integrated JWT authentication, typing indicators, and media uploads (Cloudinary)</p>
+                    <div class="project-tech">
+                        <span>React.Js</span>
+                        <span>Tailwind CSS</span>
+                        <span>Socket.IO</span>
+                        <span>Express.Js</span>
+                        <span>Node.Js</span>
+                        <span>MongoDB</span> 
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/manishyadav-10/ChatApp" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://chat-app-ff.vercel.app/login/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Add more project cards as needed -->
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Frontend Development</h3>
+                <div class="skill-items">
+                    <div class="skill-item">
+                        <i class="fab fa-html5"></i>
+                        <span>HTML5</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt"></i>
+                        <span>CSS3</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js"></i>
+                        <span>JavaScript (ES6+)</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-react"></i>
+                        <span>React.js</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3"></i>
+                        <span>Tailwind CSS</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-paint-brush"></i>
+                        <span>UI/UX Design</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="skill-category">
+                <h3>Backend</h3>
+                <div class="skill-items">
+                    <div class="skill-item">
+                        <i class="fab fa-node-js"></i>
+                        <span>Node.Js</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-server"></i>
+                        <span>Express.Js</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>MongoDB</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                   
+                    
+                </div>
+            </div>
+             <div class="skill-category">
+                <h3>Programming Languages</h3>
+                <div class="skill-items">
+                    <div class="skill-item">
+                        <i class="fas fa-code"></i>
+                        <span>C</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-code"></i>
+                        <span>C++</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js"></i>
+                        <span>JavaScript</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                   
+                    
+                </div>
+            </div>
+             <div class="skill-category">
+                <h3>Core Knowledge</h3>
+                <div class="skill-items">
+                    <div class="skill-item">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>DSA</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-cube"></i>
+                        <span>OOPs</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>DBMS</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-table"></i>
+                        <span>SQL</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-network-wired"></i>
+                        <span>Computer Network</span>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                   
+                    
+                </div>
+            </div>
+            <!-- Add more skill categories as needed -->
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <h2 class="section-title">Achievements & Certifications</h2>
+        <div class="achievements-container">
+            <div class="achievement-card">
+                <div class="achievement-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="achievement-content">
+                    <h3>NPTEL Certifications</h3>
+                    <ul>
+                        <li>Getting Started with Competitive Programming - IIT Gandhinagar</li>
+                        <li>Introduction to Machine Learning - IIT Madras</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="achievement-card">
+                <div class="achievement-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <div class="achievement-content">
+                    <h3>Competitive Programming</h3>
+                    <ul>
+                        <li>Solved 500+ DSA problems on LeetCode, GFG, and CodeChef</li>
+                        <li>CodeChef Max Rating: 1194</li>
+                        <li>Gold medalist in state level at college level</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="achievement-card">
+                <div class="achievement-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="achievement-content">
+                    <h3>Leadership</h3>
+                    <ul>
+                        <li>Executive Member, National Service Scheme (Aug 2023- Sep 2023)</li>
+                        <li>Executive Member, Sports Sub Council (Sep 2023 - Mar 2025)</li>
+                        <li>Coordinator, Departmental Tech Fest and Course Alumni Events</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            <div class="social-links">
+                <a href="https://github.com/manishyadav-10" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/manishyadav10/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy;2025 Manish Yadav. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>
